@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Stylized bison illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f1e8"/>
+      <stop offset="1" stop-color="#d8c2a8"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="35%" cy="25%" r="60%">
+      <stop offset="0" stop-color="#f0b36a" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f0b36a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="4"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .12"/></feComponentTransfer>
+      <feBlend in2="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect width="900" height="620" fill="url(#bg)"/>
+  <rect width="900" height="620" fill="url(#sun)"/>
+  <path d="M55 475C195 430 341 421 498 441c137 18 246 4 347-41" fill="none" stroke="#8c735b" stroke-width="3" opacity=".28"/>
+  <g filter="url(#grain)">
+    <path d="M214 341c-35-9-63-35-72-72 40-30 95-37 144-19 57-65 165-81 252-36 79 41 120 121 111 206-59 33-146 48-242 35-77-10-143-39-193-114Z" fill="#8b3824"/>
+    <path d="M252 250c31-71 126-95 201-72 48 15 80 48 92 82-79-14-172-14-293-10Z" fill="#2a201b"/>
+    <path d="M628 281c44-8 91 7 120 41 9 46-11 90-52 110-42-17-62-56-60-101-22-7-31-25-8-50Z" fill="#6f2d20"/>
+    <path d="M683 300c37-53 75-79 112-78-20 38-49 64-91 82" fill="none" stroke="#231a16" stroke-width="18" stroke-linecap="round"/>
+    <path d="M663 309c-8-62 8-104 50-128 0 49-13 90-39 122" fill="none" stroke="#231a16" stroke-width="14" stroke-linecap="round"/>
+    <path d="M334 419l-30 113M460 430l-8 116M585 421l34 112M208 358l-55 118" fill="none" stroke="#2b1e17" stroke-width="20" stroke-linecap="round"/>
+    <path d="M168 297c-41 9-71-1-91-32 34-4 67 4 99 24" fill="none" stroke="#2b1e17" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="705" cy="333" r="8" fill="#120d0b"/>
+    <path d="M180 284c154-43 315-42 487 2" fill="none" stroke="#e0a55d" stroke-width="5" opacity=".35"/>
+  </g>
+</svg>

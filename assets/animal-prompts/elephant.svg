@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="Stylized elephant illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef3ef"/>
+      <stop offset="1" stop-color="#c8d5c8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="68%" cy="20%" r="62%">
+      <stop offset="0" stop-color="#e9c690" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#e9c690" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paper">
+      <feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="4"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .1"/></feComponentTransfer>
+      <feBlend in2="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+  <rect width="900" height="620" fill="url(#bg)"/>
+  <rect width="900" height="620" fill="url(#glow)"/>
+  <g filter="url(#paper)">
+    <path d="M192 358c-11-94 47-169 150-192 109-24 246-5 329 61 71 56 86 151 37 222-78 41-185 55-301 41-112-14-185-57-215-132Z" fill="#5f6663"/>
+    <path d="M662 220c87-20 154 29 164 109 7 57-19 118-69 149-47 29-103 21-127-20 18-48 25-96 19-146-5-38-16-68 13-92Z" fill="#6f7772"/>
+    <path d="M217 257c-71-51-95-108-74-171 58 23 95 72 111 147" fill="#69716d"/>
+    <path d="M684 420c23 77 8 127-45 151-28-52-25-103 13-153" fill="#4a504e"/>
+    <path d="M351 443l-17 111M478 452l4 111M585 442l31 107M248 404l-50 107" fill="none" stroke="#3f4643" stroke-width="34" stroke-linecap="round"/>
+    <path d="M771 365c52 74 44 134-23 180-4-82-23-136-57-162" fill="none" stroke="#4e5652" stroke-width="42" stroke-linecap="round"/>
+    <path d="M750 392c46 8 76 28 90 60-45 15-83 7-113-23" fill="none" stroke="#f2e4cd" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="730" cy="303" r="8" fill="#151817"/>
+    <path d="M252 232c113-31 250-22 386 38" fill="none" stroke="#ecdfc8" stroke-width="5" opacity=".35"/>
+    <path d="M168 497c188 49 383 52 586 8" fill="none" stroke="#536056" stroke-width="4" opacity=".25"/>
+  </g>
+</svg>
